@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Fit Life</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#0b0f1a;
+color:white;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 60px;
+background:#0b0f1a;
+}
+
+nav h1{
+color:#7CFF3C;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px;
+}
+
+.hero h2{
+font-size:40px;
+}
+
+.green{
+color:#7CFF3C;
+}
+
+.btn{
+background:#7CFF3C;
+border:none;
+padding:12px 25px;
+border-radius:8px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.card-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+padding:60px;
+}
+
+.card{
+background:#151b2c;
+padding:30px;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+
+.card h3{
+color:#7CFF3C;
+}
+
+input, select{
+width:100%;
+padding:10px;
+margin-top:10px;
+border-radius:6px;
+border:none;
+}
+
+.progress{
+background:#151b2c;
+margin:60px;
+padding:40px;
+border-radius:15px;
+}
+
+.bar{
+height:10px;
+background:#333;
+border-radius:10px;
+margin-top:10px;
+}
+
+.fill{
+height:10px;
+background:#7CFF3C;
+width:60%;
+border-radius:10px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#0b0f1a;
+color:gray;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>AI FIT LIFE</h1>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Features</a></li>
+<li><a href="#">Success</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<div>
+<h2>Personalized Workout Plan <br> <span class="green">Just for You</span></h2>
+<p>Your AI-Powered Workout Routine for Home or Gym</p>
+
+<select>
+<option>Fitness Level</option>
+<option>Beginner</option>
+<option>Intermediate</option>
+<option>Advanced</option>
+</select>
+
+<select>
+<option>Goal</option>
+<option>Fat Loss</option>
+<option>Muscle Gain</option>
+</select>
+
+<br><br>
+<button class="btn">Generate My Workout Plan</button>
+</div>
+
+<img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e"
+width="350">
+
+</section>
+
+<section class="card-container">
+
+<div class="card">
+<h3>AI Diet Planner</h3>
+<p>AI-Recommended Daily Diet for Fat Loss or Muscle Gain.</p>
+<ul>
+<li>Breakfast – Oatmeal</li>
+<li>Lunch – Chicken & Rice</li>
+<li>Dinner – Salmon & Veggies</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Smart Sleep</h3>
+<p>Optimize your sleep for better recovery.</p>
+<ul>
+<li>Age 18-25 → 7-9 Hours</li>
+<li>Age 26-40 → 7-8 Hours</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Workout Schedule</h3>
+<ul>
+<li>Monday – Push Ups</li>
+<li>Tuesday – Cardio</li>
+<li>Wednesday – Squats</li>
+</ul>
+</div>
+
+</section>
+
+<section class="progress">
+
+<h2>Track Your Progress</h2>
+
+<p>Weight Progress</p>
+<div class="bar">
+<div class="fill"></div>
+</div>
+
+<p>Body Fat</p>
+<div class="bar">
+<div class="fill" style="width:40%"></div>
+</div>
+
+</section>
+
+<footer>
+AI Fit Life © 2026
+</footer>
+
+</body>
+</html>
